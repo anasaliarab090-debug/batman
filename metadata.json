@@ -1,0 +1,6 @@
+{
+  "name": "The Batman — Hero Showcase",
+  "description": "The Vigilante of Gotham — theatrical hero section for The Batman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
